@@ -307,7 +307,7 @@ The shape of the axe could be left or right
 Follow these shape and then you will get one:
 
 ![Netherite Axe recipe](https://github.com/keenanyafiqy/CustomRecipeX/blob/main/images/NetheriteAxeRecipe.png)
-### Netherite Hoe
+#### Netherite Hoe
 The recipe is shaped. You will need to follow the shape or else it won't work.
 
 The shape of the hoe could be left or right
