@@ -1,5 +1,5 @@
 # Keen's Custom Recipe X
-![An icon for the add-on](images/PackIcon.png)
+![An icon for the add-on](../images/PackIcon.png)
 
 An add-on that let's you craft an item that was ONLY OBTAINABLE in Creative Mode, using ``/give`` command, and an item that was lost to history (cannot obtainable with Creative Mode & ``/give`` command).
 
